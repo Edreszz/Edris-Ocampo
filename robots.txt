@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://edreszz.github.io/Edris-Ocampo/sitemap.xml

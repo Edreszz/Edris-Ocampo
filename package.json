@@ -1,0 +1,8 @@
+{
+  "name": "edris-ocampo-portfolio",
+  "private": true,
+  "scripts": {
+    "serve": "node script/serve.js",
+    "check": "node script/check-site.js"
+  }
+}

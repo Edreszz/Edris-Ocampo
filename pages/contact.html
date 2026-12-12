@@ -6,6 +6,11 @@
   <meta name="theme-color" content="#252734">
   <meta name="description" content="Contact Edris Ocampo about website design, UI/UX design, graphic design opportunities, freelance projects, and creative collaborations.">
   <title>Contact Edris Ocampo | Design Opportunities</title>
+  <link rel="canonical" href="https://edreszz.github.io/Edris-Ocampo/pages/contact.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact Edris Ocampo">
+  <meta property="og:description" content="Start a website, UI/UX, graphic design, or freelance project conversation.">
+  <meta property="og:url" content="https://edreszz.github.io/Edris-Ocampo/pages/contact.html">
   <link rel="icon" type="image/png" href="../assets/images/logo-transparent.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -54,6 +59,7 @@
               <li><a class="navbar__dropdown-item" data-page="ecommerce" href="ecommerce.html">Ecommerce</a></li>
               <li><a class="navbar__dropdown-item" data-page="websites" href="websites.html">Websites</a></li>
               <li><a class="navbar__dropdown-item" data-page="other-projects" href="other-projects.html">Other Projects</a></li>
+              <li><a class="navbar__dropdown-item" href="../index.html#graphic-designs">Graphic archive</a></li>
               <li><a class="navbar__dropdown-item" data-page="technologies" href="technologies.html">Tools &amp; Skills</a></li>
             </ul>
           </div>
@@ -123,6 +129,20 @@
                 <option value="Other inquiry">Other inquiry</option>
               </select>
             </div>
+            <div class="contact-field">
+              <label for="contact-budget">Approximate budget</label>
+              <select id="contact-budget" name="Budget range">
+                <option value="" selected>Not sure yet</option>
+                <option value="Under $500">Under $500</option>
+                <option value="$500-$1,500">$500–$1,500</option>
+                <option value="$1,500-$5,000">$1,500–$5,000</option>
+                <option value="$5,000+">$5,000+</option>
+              </select>
+            </div>
+            <div class="contact-field">
+              <label for="contact-timeline">Ideal timeline</label>
+              <input id="contact-timeline" name="Ideal timeline" type="text" placeholder="Example: March 2027" maxlength="100">
+            </div>
             <div class="contact-field contact-field--full">
               <label for="contact-message">Your message <span aria-hidden="true">*</span></label>
               <textarea id="contact-message" name="message" rows="5" placeholder="Share the details, timeline, and anything else that would be helpful..." required minlength="20" maxlength="5000"></textarea>
@@ -130,9 +150,6 @@
             </div>
           </div>
 
-          <div class="contact-form__captcha" aria-label="Spam protection">
-            <div class="h-captcha" data-captcha="true" data-size="compact"></div>
-          </div>
           <div class="contact-form__footer">
             <button class="contact-form__submit" type="submit">
               <span class="contact-form__submit-label">Send inquiry</span>
@@ -140,7 +157,7 @@
               <span class="contact-form__spinner" aria-hidden="true"></span>
             </button>
           </div>
-          <p class="contact-form__privacy">Spam protection is provided by hCaptcha and Web3Forms. Your inquiry is sent through Web3Forms to deliver it and is used to reply. Please don’t include sensitive personal information.</p>
+          <p class="contact-form__privacy">Submitted details are sent through Web3Forms to deliver your inquiry. Read the <a href="privacy.html">privacy notice</a>. Please don’t include sensitive personal information.</p>
           <p class="contact-form__status" id="contact-form-status" role="status" aria-live="polite"></p>
         </form>
       </section>
@@ -152,8 +169,6 @@
   <script src="../script/navbar.js"></script>
   <script src="../script/clock.js"></script>
   <script src="../script/scroll.js"></script>
-  <script src="../script/spider-family.js"></script>
-  <script src="https://web3forms.com/client/script.js" async defer></script>
   <script src="../script/contact-form.js"></script>
 </body>
 </html>

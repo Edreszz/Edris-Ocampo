@@ -297,10 +297,6 @@
   line-height: 1.6;
 }
 
-.contact-form__captcha {
-  margin-top: 20px;
-}
-
 .contact-form__submit {
   position: relative;
   display: inline-flex;

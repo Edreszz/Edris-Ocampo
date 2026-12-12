@@ -137,9 +137,11 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 
-  closeButton.addEventListener("click", function () {
-    preview.close();
-  });
+  if (closeButton) {
+    closeButton.addEventListener("click", function () {
+      preview.close();
+    });
+  }
 
   document.addEventListener("keydown", function (event) {
     if (event.key === "Escape" && preview.open) preview.close();

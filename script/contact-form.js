@@ -6,7 +6,24 @@ document.addEventListener("DOMContentLoaded", function () {
 
   if (!form || !status || !submitButton || !submitLabel) return;
 
-  const captchaContainer = form.querySelector(".h-captcha");
+  const params = new URLSearchParams(window.location.search);
+  const service = params.get("service");
+  const opportunity = form.elements.namedItem("Opportunity type");
+  const message = form.elements.namedItem("message");
+  const serviceLabels = {
+    "web-design": "Freelance project",
+    wordpress: "Freelance project",
+    "email-marketing": "Freelance project",
+    collateral: "Freelance project",
+    "design-handoff": "Design collaboration",
+    "it-support": "Other inquiry"
+  };
+  if (service && opportunity && serviceLabels[service]) {
+    opportunity.value = serviceLabels[service];
+  }
+  if (service && message) {
+    message.value = `I’m interested in discussing ${service.replaceAll("-", " ")}.`;
+  }
 
   function showStatus(message, type) {
     status.textContent = message;
@@ -16,17 +33,6 @@ document.addEventListener("DOMContentLoaded", function () {
   form.addEventListener("submit", async function (event) {
     event.preventDefault();
     if (!form.reportValidity()) return;
-
-    const captchaResponse = form.querySelector(
-      'textarea[name="h-captcha-response"]'
-    );
-    if (captchaContainer && (!captchaResponse || !captchaResponse.value.trim())) {
-      showStatus(
-        "Please complete the hCaptcha check before sending your inquiry.",
-        "error"
-      );
-      return;
-    }
 
     const originalLabel = submitLabel.textContent;
     submitButton.disabled = true;
